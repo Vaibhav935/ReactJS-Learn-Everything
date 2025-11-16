@@ -1,0 +1,11 @@
+#head{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    padding: 5px 7px;
+    background-color: crimson;
+    border: none;
+    border-radius: 5px;
+}

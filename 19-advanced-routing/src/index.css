@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+#page{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 70px;
+    text-decoration: underline;
+    font-weight: 600;
+    white-space: nowrap;
+    text-transform: capitalize;
+}

@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  padding: 5px;
+}
+
+#card{
+  background-color: pink;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 30px;
+}
+
+.nav{
+  background-color: plum;
+  padding: 10px;
+  text-align: center;
+}
